@@ -21,11 +21,11 @@ You would then start the interview, and the ElevenLabs AI agent would talk to yo
 
 Once completed, it would review your progress and tell you how well you performed.
 
-Created using
+### Created using
 - Lovable AI – Development of the application.
 - ElevenLabs – Connected via an API to conduct the interview.
 
-Issues We Ran Into
+### Issues We Ran Into
 - At the beginning, Elliot was struggling with connecting the ElevenLabs API to Lovable.
 - Nearing the end of the coding deadline, everything broke because Radu inputted a prompt that, instead of changing just the second screen, replaced all the screens with the second screen.
 
@@ -44,6 +44,7 @@ Unlike other teams, which were fractured and struggling to put their application
 - A full lecture hall of at least 120 people.
 - Four judges.
 - Jennifer and I presented.
+  
 It was very nerve-racking presenting to 120 people and four judges. Out of the whole team, only Jennifer and I presented.
 
 She started off the pitch. I was then given the microphone to talk about the product and give the live demonstration.
